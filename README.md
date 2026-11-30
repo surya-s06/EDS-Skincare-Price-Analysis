@@ -7,6 +7,8 @@ This project investigates whether higher skincare product prices are associated 
 
 The project was developed as part of the Essentials of Data Science (EDS) course at Mahindra University.
 
+Colab link: https://colab.research.google.com/drive/1QmBJZnnmVPwoCs9KOdngjH3lErUiupB8
+
 ## Research Objectives
 
 - Investigate the relationship between skincare prices and customer ratings.
