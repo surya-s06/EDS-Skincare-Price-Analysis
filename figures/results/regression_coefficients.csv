@@ -1,0 +1,16 @@
+Feature,Coefficient
+num__log_price,0.0439113622827746
+num__log_reviews,0.07798095053595676
+num__log_loves,-0.044112081556877236
+cat__secondary_category_Eye Care,-0.23716184872055615
+cat__secondary_category_High Tech Tools,-0.10914144823399892
+cat__secondary_category_Lip Balms & Treatments,-0.1558966563281574
+cat__secondary_category_Masks,-0.013380117236604316
+cat__secondary_category_Mini Size,-0.20940195578992035
+cat__secondary_category_Moisturizers,-0.06231242607835596
+cat__secondary_category_Self Tanners,-0.33082907822236324
+cat__secondary_category_Shop by Concern,-0.2626688684712735
+cat__secondary_category_Sunscreen,-0.1303742420671335
+cat__secondary_category_Treatments,-0.038172492458324846
+cat__secondary_category_Value & Gift Sets,-0.020249652620838214
+cat__secondary_category_Wellness,-0.15152628836864157

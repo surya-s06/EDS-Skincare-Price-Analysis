@@ -1,0 +1,4 @@
+Model,Best Parameters
+Ridge Regression,{'regressor__alpha': 10}
+Lasso Regression,{'regressor__alpha': 0.001}
+Random Forest,"{'regressor__max_depth': 10, 'regressor__min_samples_leaf': 5}"
