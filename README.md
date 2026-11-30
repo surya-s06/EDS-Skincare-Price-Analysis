@@ -202,7 +202,7 @@ Customer ratings should not be interpreted as objective measures of clinical eff
 
 ## Project Demonstration Video
 
-The demonstration video link will be added before final submission.
+[Click here to watch our project demonstration video](https://youtu.be/_keoVsLGTvU?si=W7KPLaSWE1cjcaWz)
 
 ## Acknowledgments
 
