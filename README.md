@@ -208,3 +208,11 @@ The demonstration video link will be added before final submission.
 - Kaggle
 - Open-source Python libraries
 - OpenAI ChatGPT for development, debugging, methodological refinement, and documentation assistance
+
+
+## Team Members
+
+- Tanushka Angati - SE24UCSE148
+- Surya Sivakumar - SE24UARI178
+
+Individual contributions are documented in the final research paper.
