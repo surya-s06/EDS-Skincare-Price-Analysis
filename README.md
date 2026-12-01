@@ -1,4 +1,6 @@
 
+
+
 # Beyond the Price Tag: A Data-Driven Analysis of Skincare Pricing and Consumer Satisfaction
 
 ## Project Overview
@@ -7,7 +9,9 @@ This project investigates whether higher skincare product prices are associated 
 
 The project was developed as part of the Essentials of Data Science (EDS) course at Mahindra University.
 
-Colab link: https://colab.research.google.com/drive/1QmBJZnnmVPwoCs9KOdngjH3lErUiupB8
+Colab link: [https://colab.research.google.com/drive/1QmBJZnnmVPwoCs9KOdngjH3lErUiupB8](url)
+
+Youtube Video link (Demonstration): [https://www.youtube.com/watch?v=_keoVsLGTvU](url)
 
 ## Research Objectives
 
